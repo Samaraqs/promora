@@ -50,11 +50,7 @@ Route::prefix('consumer')->name('consumer.')->middleware('consumer')->group(func
     Route::post('/subscriptions/{seller}/toggle', [SubscriptionController::class, 'toggle'])->name('subscriptions.toggle');
 });
 
-<<<<<<< HEAD
-// ─── Seller Auth 
-=======
 // ─── Seller Auth ──────────────────────────────────────────────────────────────
->>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
 Route::prefix('seller')->name('seller.')->group(function () {
     Route::get('/register', [SellerAuthController::class, 'showRegister'])->name('register');
     Route::post('/register', [SellerAuthController::class, 'register']);
