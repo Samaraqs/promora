@@ -261,16 +261,27 @@
                 <div>
                     <h4 class="text-white font-semibold mb-3">Tautan</h4>
                     <ul class="space-y-2 text-sm">
+<<<<<<< HEAD
                         <li><a href="{{ url('/explore') }}" class="transition-colors" style="color: #d1d5db;" onmouseover="this.style.color='#FFB800'" onmouseout="this.style.color='#d1d5db'">Jelajahi Promo</a></li>
                         <li><a href="{{ url('/hot-deals') }}" class="transition-colors" style="color: #d1d5db;" onmouseover="this.style.color='#FFB800'" onmouseout="this.style.color='#d1d5db'">Hot Deals</a></li>
                         <li><a href="{{ url('/calendar') }}" class="transition-colors" style="color: #d1d5db;" onmouseover="this.style.color='#FFB800'" onmouseout="this.style.color='#d1d5db'">Kalender Event</a></li>
+=======
+                        <li><a href="{{ url('/explore') }}" class="inline-flex items-center min-h-[44px] py-2 transition-colors" style="color: #d1d5db;" onmouseover="this.style.color='#FFB800'" onmouseout="this.style.color='#d1d5db'">Jelajahi Promo</a></li>
+                        <li><a href="{{ url('/hot-deals') }}" class="inline-flex items-center min-h-[44px] py-2 transition-colors" style="color: #d1d5db;" onmouseover="this.style.color='#FFB800'" onmouseout="this.style.color='#d1d5db'">Hot Deals</a></li>
+                        <li><a href="{{ url('/calendar') }}" class="inline-flex items-center min-h-[44px] py-2 transition-colors" style="color: #d1d5db;" onmouseover="this.style.color='#FFB800'" onmouseout="this.style.color='#d1d5db'">Kalender Event</a></li>
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                     </ul>
                 </div>
                 <div>
                     <h4 class="text-white font-semibold mb-3">Bergabung</h4>
                     <ul class="space-y-2 text-sm">
+<<<<<<< HEAD
                         <li><a href="{{ route('consumer.register') }}" class="transition-colors" style="color: #d1d5db;" onmouseover="this.style.color='#FFB800'" onmouseout="this.style.color='#d1d5db'">Daftar sebagai Konsumen</a></li>
                         <li><a href="{{ route('seller.register') }}" class="transition-colors" style="color: #d1d5db;" onmouseover="this.style.color='#FFB800'" onmouseout="this.style.color='#d1d5db'">Daftarkan UMKM Anda</a></li>
+=======
+                        <li><a href="{{ route('consumer.register') }}" class="inline-flex items-center min-h-[44px] py-2 transition-colors" style="color: #d1d5db;" onmouseover="this.style.color='#FFB800'" onmouseout="this.style.color='#d1d5db'">Daftar sebagai Konsumen</a></li>
+                        <li><a href="{{ route('seller.register') }}" class="inline-flex items-center min-h-[44px] py-2 transition-colors" style="color: #d1d5db;" onmouseover="this.style.color='#FFB800'" onmouseout="this.style.color='#d1d5db'">Daftarkan UMKM Anda</a></li>
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                     </ul>
                 </div>
             </div>

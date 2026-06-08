@@ -8,7 +8,11 @@
     {{-- Page Header --}}
     <div class="flex items-center space-x-3">
         <a href="{{ route('admin.categories.index') }}"
+<<<<<<< HEAD
            class="text-gray-400 hover:text-gray-600 transition-colors">
+=======
+           class="text-gray-400 hover:text-gray-600 transition-colors min-h-[44px] min-w-[44px] flex items-center justify-center">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
             </svg>
@@ -50,7 +54,11 @@
                        @input="generateSlug()"
                        value="{{ old('name') }}"
                        placeholder="Contoh: Kuliner"
+<<<<<<< HEAD
                        class="w-full px-4 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent
+=======
+                       class="w-full px-4 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                               @error('name') border-red-400 @enderror"
                        required>
                 @error('name')
@@ -71,7 +79,11 @@
                        @input="slugManuallyEdited = true"
                        value="{{ old('slug') }}"
                        placeholder="contoh: kuliner"
+<<<<<<< HEAD
                        class="w-full px-4 py-2.5 border border-gray-300 rounded-lg text-sm font-mono focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent
+=======
+                       class="w-full px-4 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-sm font-mono focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                               @error('slug') border-red-400 @enderror"
                        required>
                 @error('slug')
@@ -91,7 +103,11 @@
                        value="{{ old('icon') }}"
                        placeholder="🍜"
                        maxlength="10"
+<<<<<<< HEAD
                        class="w-32 px-4 py-2.5 border border-gray-300 rounded-lg text-xl focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent
+=======
+                       class="w-32 px-4 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-xl focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                               @error('icon') border-red-400 @enderror">
                 @error('icon')
                     <p class="mt-1 text-xs text-red-500">{{ $message }}</p>

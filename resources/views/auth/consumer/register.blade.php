@@ -3,6 +3,7 @@
 @section('title', 'Daftar sebagai Konsumen - Promora')
 
 @section('content')
+<<<<<<< HEAD
 <div class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8" style="background: linear-gradient(135deg, #FEF2F2 0%, #F3E1E1 100%);">
     <div class="max-w-md w-full space-y-6">
 
@@ -23,6 +24,18 @@
             <p class="mt-2 text-sm text-gray-500">
                 Sudah punya akun?
                 <a href="{{ route('consumer.login') }}" class="font-medium" style="color: #DD3015;">
+=======
+<div class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8" style="background-color: #F3E1E1;">
+    <div class="max-w-md w-full space-y-8">
+
+        {{-- Header --}}
+        <div class="text-center">
+            <a href="{{ url('/') }}" class="inline-block text-3xl font-bold min-h-[44px] leading-none pt-2.5" style="color: #DD3015;">Promora</a>
+            <h2 class="mt-4 text-2xl font-bold text-gray-800">Daftar sebagai Konsumen</h2>
+            <p class="mt-2 text-sm text-gray-500">
+                Sudah punya akun?
+                <a href="{{ route('consumer.login') }}" class="inline-flex items-center font-medium min-h-[44px] px-1" style="color: #DD3015;">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                     Masuk di sini
                 </a>
             </p>
@@ -140,7 +153,11 @@
 
         <p class="text-center text-sm text-gray-500">
             Ingin bergabung sebagai penjual?
+<<<<<<< HEAD
             <a href="{{ route('seller.register') }}" class="font-medium" style="color: #DD3015;">
+=======
+            <a href="{{ route('seller.register') }}" class="inline-flex items-center font-medium min-h-[44px] px-1" style="color: #DD3015;">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                 Daftarkan UMKM Anda
             </a>
         </p>

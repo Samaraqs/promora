@@ -73,6 +73,10 @@ class ConsumerAuthController extends Controller
         request()->session()->invalidate();
         request()->session()->regenerateToken();
 
+<<<<<<< HEAD
         return redirect()->route('consumer.login');
+=======
+        return redirect('/');
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
     }
 }

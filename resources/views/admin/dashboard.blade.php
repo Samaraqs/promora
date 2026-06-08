@@ -94,7 +94,11 @@
                                               onsubmit="return confirm('Setujui seller {{ addslashes($seller->business_name) }}?')">
                                             @csrf
                                             <button type="submit"
+<<<<<<< HEAD
                                                     class="inline-flex items-center px-3 py-1.5 bg-green-500 text-white text-xs font-medium rounded-lg hover:bg-green-600 transition-colors min-h-[36px]">
+=======
+                                                    class="inline-flex items-center px-3 py-2 bg-green-500 text-white text-xs font-medium rounded-lg hover:bg-green-600 transition-colors min-h-[44px]">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                                                 <svg class="w-3.5 h-3.5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
                                                 </svg>
@@ -109,7 +113,11 @@
                                             @csrf
                                             @method('DELETE')
                                             <button type="submit"
+<<<<<<< HEAD
                                                     class="inline-flex items-center px-3 py-1.5 bg-red-500 text-white text-xs font-medium rounded-lg hover:bg-red-600 transition-colors min-h-[36px]">
+=======
+                                                    class="inline-flex items-center px-3 py-2 bg-red-500 text-white text-xs font-medium rounded-lg hover:bg-red-600 transition-colors min-h-[44px]">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                                                 <svg class="w-3.5 h-3.5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
                                                 </svg>

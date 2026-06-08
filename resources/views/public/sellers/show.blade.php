@@ -183,7 +183,11 @@
                                   rows="3"
                                   maxlength="1000"
                                   placeholder="Bagikan pengalaman Anda dengan seller ini..."
+<<<<<<< HEAD
                                   class="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-orange-300 resize-none">{{ old('comment') }}</textarea>
+=======
+                                  class="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-orange-300 resize-none min-h-[44px]">{{ old('comment') }}</textarea>
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                         @error('comment')
                             <p class="text-xs text-red-500 mt-1">{{ $message }}</p>
                         @enderror

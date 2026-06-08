@@ -8,7 +8,11 @@
 
         {{-- Header --}}
         <div class="text-center">
+<<<<<<< HEAD
             <a href="{{ url('/') }}" class="text-3xl font-bold text-orange-500">Promora</a>
+=======
+            <a href="{{ url('/') }}" class="inline-block text-3xl font-bold text-orange-500 min-h-[44px] leading-none pt-2.5">Promora</a>
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
             <h2 class="mt-4 text-2xl font-bold text-gray-800">Admin Panel</h2>
             <p class="mt-2 text-sm text-gray-500">Masuk dengan akun administrator</p>
         </div>

@@ -46,12 +46,21 @@ class DashboardTest extends TestCase
         $response = $this->actingAs($consumer)->get(route('consumer.dashboard'));
 
         $response->assertStatus(200);
+<<<<<<< HEAD
         $response->assertViewHas('feedPromos', function ($feedPromos) use ($promo) {
             return $feedPromos->contains('id', $promo->id);
         });
         $response->assertViewHas('feedPromos', function ($feedPromos) {
             // Should not contain promo from non-subscribed seller
             return !$feedPromos->contains('title', 'Promo Seller Lain');
+=======
+        $response->assertViewHas('promoFeed', function ($promoFeed) use ($promo) {
+            return $promoFeed->contains('id', $promo->id);
+        });
+        $response->assertViewHas('promoFeed', function ($promoFeed) {
+            // Should not contain promo from non-subscribed seller
+            return !$promoFeed->contains('title', 'Promo Seller Lain');
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
         });
     }
 
@@ -120,8 +129,13 @@ class DashboardTest extends TestCase
         $response = $this->actingAs($consumer)->get(route('consumer.dashboard'));
 
         $response->assertStatus(200);
+<<<<<<< HEAD
         $response->assertViewHas('bookmarksCount', 3);
         $response->assertViewHas('subscriptionsCount', 2);
+=======
+        $response->assertViewHas('bookmarkCount', 3);
+        $response->assertViewHas('subscriptionCount', 2);
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
     }
 
     /**
@@ -144,8 +158,13 @@ class DashboardTest extends TestCase
         $response = $this->actingAs($consumer)->get(route('consumer.dashboard'));
 
         $response->assertStatus(200);
+<<<<<<< HEAD
         $response->assertViewHas('feedPromos', function ($feedPromos) {
             return $feedPromos->isEmpty();
+=======
+        $response->assertViewHas('promoFeed', function ($promoFeed) {
+            return $promoFeed->isEmpty();
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
         });
     }
 }

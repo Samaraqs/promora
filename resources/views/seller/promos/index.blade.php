@@ -54,7 +54,11 @@
                             <td class="px-6 py-4">
                                 <div class="flex items-center space-x-3">
                                     @if($promo->poster_image)
+<<<<<<< HEAD
                                         <img src="{{ Storage::url($promo->poster_image) }}"
+=======
+                                        <img src="{{ asset('storage/' . $promo->poster_image) }}"
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                                              alt="{{ $promo->title }}"
                                              class="w-10 h-10 rounded-lg object-cover flex-shrink-0">
                                     @else
@@ -85,7 +89,11 @@
                             <td class="px-6 py-4">
                                 <div class="flex items-center space-x-2">
                                     <a href="{{ route('seller.promos.edit', $promo) }}"
+<<<<<<< HEAD
                                        class="inline-flex items-center px-3 py-1.5 text-xs font-medium text-blue-600 bg-blue-50 rounded-lg hover:bg-blue-100 transition-colors min-h-[36px]">
+=======
+                                       class="inline-flex items-center px-3 py-2 text-xs font-medium text-blue-600 bg-blue-50 rounded-lg hover:bg-blue-100 transition-colors min-h-[44px]">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                                         Edit
                                     </a>
                                     <form method="POST" action="{{ route('seller.promos.destroy', $promo) }}"
@@ -93,7 +101,11 @@
                                         @csrf
                                         @method('DELETE')
                                         <button type="submit"
+<<<<<<< HEAD
                                                 class="inline-flex items-center px-3 py-1.5 text-xs font-medium text-red-600 bg-red-50 rounded-lg hover:bg-red-100 transition-colors min-h-[36px]">
+=======
+                                                class="inline-flex items-center px-3 py-2 text-xs font-medium text-red-600 bg-red-50 rounded-lg hover:bg-red-100 transition-colors min-h-[44px]">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                                             Hapus
                                         </button>
                                     </form>

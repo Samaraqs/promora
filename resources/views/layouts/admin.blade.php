@@ -43,6 +43,22 @@
 
         {{-- Navigation --}}
         <nav class="px-4 py-4 space-y-1 flex-1 overflow-y-auto">
+<<<<<<< HEAD
+=======
+            {{-- Beranda: link ke homepage publik --}}
+            <a href="{{ url('/') }}"
+               class="flex items-center space-x-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors min-h-[44px]
+                      {{ request()->is('/') ? 'bg-red-50 text-red-600' : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900' }}">
+                <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M9 22V12h6v10"/>
+                </svg>
+                <span>Beranda</span>
+            </a>
+
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
             {{-- Dashboard --}}
             <a href="{{ route('admin.dashboard') }}"
                class="flex items-center space-x-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors min-h-[44px]

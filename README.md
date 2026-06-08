@@ -7,18 +7,32 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
+<<<<<<< HEAD
 ## Setup
 
 After cloning the repository and installing dependencies, run the following commands:
+=======
+## Installation
+
+After cloning the repository, follow these steps:
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
 
 ```bash
 composer install
 cp .env.example .env
 php artisan key:generate
 php artisan migrate --seed
+<<<<<<< HEAD
 ```
 
 Run `php artisan storage:link` to create the public storage symlink (required for file uploads such as promo posters, event posters, and seller logos to be publicly accessible).
+=======
+php artisan storage:link
+```
+
+> **`php artisan storage:link`** creates the public storage symlink at `public/storage → storage/app/public`.
+> This is **required** for uploaded files (promo posters, event posters, and seller logos) to be publicly accessible via the browser.
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
 
 ## About Laravel
 

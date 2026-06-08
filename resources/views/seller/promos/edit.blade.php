@@ -81,7 +81,11 @@
                 @if($promo->poster_image)
                     <div x-show="hasExistingImage && !imagePreview">
                         <p class="text-xs text-gray-500 mb-2">Poster saat ini:</p>
+<<<<<<< HEAD
                         <img src="{{ Storage::url($promo->poster_image) }}"
+=======
+                        <img src="{{ asset('storage/' . $promo->poster_image) }}"
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                              alt="{{ $promo->title }}"
                              class="w-full max-w-sm h-48 object-cover rounded-lg border border-gray-200">
                     </div>
@@ -172,7 +176,11 @@
                         </label>
                         <input type="date" id="end_date" name="end_date"
                                value="{{ old('end_date', $promo->end_date->format('Y-m-d')) }}"
+<<<<<<< HEAD
                                class="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('end_date') border-red-400 @enderror">
+=======
+                               class="w-full px-3 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('end_date') border-red-400 @enderror">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                         @error('end_date')
                             <p class="mt-1 text-xs text-red-500">{{ $message }}</p>
                         @enderror

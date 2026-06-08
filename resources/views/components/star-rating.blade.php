@@ -17,7 +17,11 @@
          role="radiogroup"
          aria-label="Pilih rating">
         @for($i = 1; $i <= 5; $i++)
+<<<<<<< HEAD
             <label class="cursor-pointer" title="{{ $i }} bintang">
+=======
+            <label class="cursor-pointer inline-flex items-center justify-center min-h-[44px] min-w-[44px]" title="{{ $i }} bintang">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                 <input type="radio"
                        name="{{ $name }}"
                        value="{{ $i }}"

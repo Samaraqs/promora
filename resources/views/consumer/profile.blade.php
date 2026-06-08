@@ -41,7 +41,12 @@
 
                     {{-- Upload Button --}}
                     <label for="avatar"
+<<<<<<< HEAD
                            class="absolute -bottom-1 -right-1 w-7 h-7 bg-orange-500 rounded-full flex items-center justify-center cursor-pointer hover:bg-orange-600 transition-colors shadow-sm">
+=======
+                           class="absolute -bottom-1 -right-1 w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center cursor-pointer hover:bg-orange-600 transition-colors shadow-sm"
+                           title="Ganti foto profil">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                         <svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                   d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
@@ -85,7 +90,11 @@
                 </label>
                 <input type="text" id="name" name="name"
                        value="{{ old('name', $user->name) }}"
+<<<<<<< HEAD
                        class="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent
+=======
+                       class="w-full px-3 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                               @error('name') border-red-400 @enderror"
                        placeholder="Nama lengkap kamu"
                        required>
@@ -101,7 +110,11 @@
                 </label>
                 <input type="email" id="email" name="email"
                        value="{{ old('email', $user->email) }}"
+<<<<<<< HEAD
                        class="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent
+=======
+                       class="w-full px-3 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                               @error('email') border-red-400 @enderror"
                        placeholder="email@contoh.com"
                        required>
@@ -117,7 +130,11 @@
                 </label>
                 <input type="text" id="location" name="location"
                        value="{{ old('location', $user->location) }}"
+<<<<<<< HEAD
                        class="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent
+=======
+                       class="w-full px-3 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                               @error('location') border-red-400 @enderror"
                        placeholder="Kota atau kecamatan kamu">
                 @error('location')

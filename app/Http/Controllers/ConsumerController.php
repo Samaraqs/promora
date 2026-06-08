@@ -18,10 +18,18 @@ class ConsumerController extends Controller
     {
         $user = auth()->user();
 
+<<<<<<< HEAD
+=======
+        // Stats
+        $bookmarkCount     = $user->bookmarks()->count();
+        $subscriptionCount = $user->subscriptions()->count();
+
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
         // Subscribed seller IDs
         $subscribedSellerIds = $user->subscriptions()->pluck('seller_id');
 
         // Feed: promos from subscribed sellers, latest first
+<<<<<<< HEAD
         $feedPromos = Promo::active()
             ->whereIn('seller_id', $subscribedSellerIds)
             ->with(['seller', 'category'])
@@ -49,6 +57,31 @@ class ConsumerController extends Controller
             'bookmarksCount',
             'subscriptionsCount',
             'bookmarkedPromoIds'
+=======
+        if ($subscribedSellerIds->isEmpty()) {
+            $promoFeed = collect();
+        } else {
+            $promoFeed = Promo::with(['seller', 'category'])
+                ->where('status', 'active')
+                ->whereIn('seller_id', $subscribedSellerIds)
+                ->orderBy('created_at', 'desc')
+                ->get();
+        }
+
+        // Hot deals: active promos ending within 48 hours
+        $hotDeals = Promo::with(['seller', 'category'])
+            ->hotDeals()
+            ->orderBy('end_date')
+            ->take(4)
+            ->get();
+
+        return view('consumer.dashboard', compact(
+            'user',
+            'bookmarkCount',
+            'subscriptionCount',
+            'promoFeed',
+            'hotDeals'
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
         ));
     }
 

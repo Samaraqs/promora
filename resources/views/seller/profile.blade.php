@@ -28,7 +28,11 @@
                     <div class="flex-shrink-0">
                         <div x-show="!logoPreview">
                             @if($sellerProfile->logo)
+<<<<<<< HEAD
                                 <img src="{{ Storage::url($sellerProfile->logo) }}"
+=======
+                                <img src="{{ asset('storage/' . $sellerProfile->logo) }}"
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                                      alt="{{ $sellerProfile->business_name }}"
                                      class="w-20 h-20 rounded-full object-cover border-2 border-gray-200">
                             @else
@@ -74,7 +78,11 @@
                     </label>
                     <input type="text" id="business_name" name="business_name"
                            value="{{ old('business_name', $sellerProfile->business_name) }}"
+<<<<<<< HEAD
                            class="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('business_name') border-red-400 @enderror">
+=======
+                           class="w-full px-3 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('business_name') border-red-400 @enderror">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                     @error('business_name')
                         <p class="mt-1 text-xs text-red-500">{{ $message }}</p>
                     @enderror
@@ -86,7 +94,11 @@
                         Kategori Bisnis <span class="text-red-500">*</span>
                     </label>
                     <select id="business_category" name="business_category"
+<<<<<<< HEAD
                             class="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('business_category') border-red-400 @enderror">
+=======
+                            class="w-full px-3 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('business_category') border-red-400 @enderror">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                         @foreach(['Kuliner', 'Fashion', 'Jasa', 'Kesehatan', 'Pendidikan', 'Hiburan'] as $cat)
                             <option value="{{ $cat }}" {{ old('business_category', $sellerProfile->business_category) === $cat ? 'selected' : '' }}>
                                 {{ $cat }}
@@ -102,7 +114,11 @@
                 <div>
                     <label for="description" class="block text-sm font-medium text-gray-700 mb-1">Deskripsi Bisnis</label>
                     <textarea id="description" name="description" rows="4"
+<<<<<<< HEAD
                               class="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('description') border-red-400 @enderror"
+=======
+                              class="w-full px-3 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('description') border-red-400 @enderror"
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                               placeholder="Ceritakan tentang bisnis Anda...">{{ old('description', $sellerProfile->description) }}</textarea>
                     @error('description')
                         <p class="mt-1 text-xs text-red-500">{{ $message }}</p>
@@ -120,7 +136,11 @@
                         Alamat <span class="text-red-500">*</span>
                     </label>
                     <textarea id="address" name="address" rows="2"
+<<<<<<< HEAD
                               class="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('address') border-red-400 @enderror"
+=======
+                              class="w-full px-3 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('address') border-red-400 @enderror"
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                               placeholder="Alamat lengkap bisnis Anda">{{ old('address', $sellerProfile->address) }}</textarea>
                     @error('address')
                         <p class="mt-1 text-xs text-red-500">{{ $message }}</p>
@@ -133,7 +153,11 @@
                         <label for="latitude" class="block text-sm font-medium text-gray-700 mb-1">Latitude</label>
                         <input type="number" id="latitude" name="latitude" step="any"
                                value="{{ old('latitude', $sellerProfile->latitude) }}"
+<<<<<<< HEAD
                                class="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('latitude') border-red-400 @enderror"
+=======
+                               class="w-full px-3 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('latitude') border-red-400 @enderror"
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                                placeholder="-6.2088">
                         @error('latitude')
                             <p class="mt-1 text-xs text-red-500">{{ $message }}</p>
@@ -144,7 +168,11 @@
                         <label for="longitude" class="block text-sm font-medium text-gray-700 mb-1">Longitude</label>
                         <input type="number" id="longitude" name="longitude" step="any"
                                value="{{ old('longitude', $sellerProfile->longitude) }}"
+<<<<<<< HEAD
                                class="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('longitude') border-red-400 @enderror"
+=======
+                               class="w-full px-3 py-2.5 min-h-[44px] border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent @error('longitude') border-red-400 @enderror"
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                                placeholder="106.8456">
                         @error('longitude')
                             <p class="mt-1 text-xs text-red-500">{{ $message }}</p>

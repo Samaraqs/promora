@@ -135,28 +135,48 @@ class LoginTest extends TestCase
     }
 
     /**
+<<<<<<< HEAD
      * Test consumer logout redirects to consumer login.
      */
     public function test_consumer_logout_redirects_to_consumer_login(): void
+=======
+     * Test consumer logout redirects to homepage (public).
+     */
+    public function test_consumer_logout_redirects_to_homepage(): void
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
     {
         $user = User::factory()->create(['role' => 'consumer']);
 
         $response = $this->actingAs($user)->post(route('consumer.logout'));
 
+<<<<<<< HEAD
         $response->assertRedirect(route('consumer.login'));
+=======
+        $response->assertRedirect('/');
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
         $this->assertGuest();
     }
 
     /**
+<<<<<<< HEAD
      * Test seller logout redirects to seller login.
      */
     public function test_seller_logout_redirects_to_seller_login(): void
+=======
+     * Test seller logout redirects to homepage (public).
+     */
+    public function test_seller_logout_redirects_to_homepage(): void
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
     {
         $user = User::factory()->create(['role' => 'seller']);
 
         $response = $this->actingAs($user)->post(route('seller.logout'));
 
+<<<<<<< HEAD
         $response->assertRedirect(route('seller.login'));
+=======
+        $response->assertRedirect('/');
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
         $this->assertGuest();
     }
 

@@ -100,7 +100,11 @@
                     </label>
 
                     <button type="button" x-show="imagePreview" @click="imagePreview = null; $el.previousElementSibling.querySelector('input').value = ''"
+<<<<<<< HEAD
                             class="mt-2 text-xs text-red-500 hover:text-red-600">
+=======
+                            class="mt-2 text-xs text-red-500 hover:text-red-600 min-h-[44px] px-2 py-1">
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
                         Hapus gambar
                     </button>
 

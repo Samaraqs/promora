@@ -15,6 +15,7 @@ class SellerController extends Controller
      */
     public function dashboard(): View
     {
+<<<<<<< HEAD
         $sellerProfile = auth()->user()->sellerProfile;
 
         $totalPromos    = $sellerProfile->promos()->count();
@@ -22,6 +23,15 @@ class SellerController extends Controller
         $activePromos   = $sellerProfile->promos()->where('status', 'active')->count();
         $subscribers    = $sellerProfile->subscribers()->count();
         $averageRating  = $sellerProfile->averageRating();
+=======
+        $sellerProfile = auth()->user()->sellerProfile()->with('subscribers')->first();
+
+        $totalPromos     = $sellerProfile->promos()->count();
+        $totalViews      = $sellerProfile->promos()->sum('view_count');
+        $activePromos    = $sellerProfile->promos()->where('status', 'active')->count();
+        $subscriberCount = $sellerProfile->subscribers()->count();
+        $averageRating   = $sellerProfile->averageRating();
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
 
         $promos = $sellerProfile->promos()
             ->with('category')
@@ -33,7 +43,11 @@ class SellerController extends Controller
             'totalPromos',
             'totalViews',
             'activePromos',
+<<<<<<< HEAD
             'subscribers',
+=======
+            'subscriberCount',
+>>>>>>> 45372f182fd9396c02159e52bc6b09341316ec70
             'averageRating',
             'promos'
         ));
